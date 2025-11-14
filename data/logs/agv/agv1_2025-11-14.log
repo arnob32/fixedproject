@@ -14,3 +14,29 @@
 [2025-11-14 02:02:24] AGV-1 moving to Gate L
 [2025-11-14 02:02:24] AGV-1 reached Gate L | Battery: 45.0%
 [2025-11-14 02:02:25] AGV-1 unloaded baggage 11 into storage.
+[2025-11-14 13:13:17] AGV-1 moving to Gate Z
+[2025-11-14 13:13:17] AGV-1 battery depleted to 0%. Marked as unavailable.
+[2025-11-14 13:13:17] AGV-1 reached Gate Z | Battery: 0.0%
+[2025-11-14 13:13:17] AGV-1 loaded baggage 1
+[2025-11-14 13:13:17] AGV-1 unloaded baggage 1 into storage.
+[2025-11-14 13:13:17] AGV-1 moving to Gate B
+[2025-11-14 13:13:17] AGV-1 reached Gate B | Battery: 80.0%
+[2025-11-14 13:13:26] AGV-1 loaded baggage 101
+[2025-11-14 13:13:26] AGV-1 moving to Gate A
+[2025-11-14 13:13:26] AGV-1 reached Gate A | Battery: 80.0%
+[2025-11-14 13:13:26] AGV-1 unloaded baggage 101 into storage.
+[2025-11-14 13:13:26] AGV-1 loaded baggage 102
+[2025-11-14 13:13:26] AGV-1 moving to Gate B
+[2025-11-14 13:13:26] AGV-1 reached Gate B | Battery: 80.0%
+[2025-11-14 13:13:26] AGV-1 unloaded baggage 102 into storage.
+[2025-11-14 13:13:26] AGV-1 moving to Gate Z
+[2025-11-14 13:13:26] AGV-1 battery depleted to 0%. Marked as unavailable.
+[2025-11-14 13:13:26] AGV-1 reached Gate Z | Battery: 0.0%
+[2025-11-14 13:13:26] AGV-1 loaded baggage 1
+[2025-11-14 13:13:26] AGV-1 unloaded baggage 1 into storage.
+[2025-11-14 13:13:26] AGV-1 moving to Gate B
+[2025-11-14 13:13:26] AGV-1 reached Gate B | Battery: 80.0%
+[2025-11-14 13:32:50] AGV-1 loaded baggage 1
+[2025-11-14 13:32:52] AGV-1 moving to Gate B
+[2025-11-14 13:32:52] AGV-1 reached Gate B | Battery: 75.0%
+[2025-11-14 13:32:53] AGV-1 unloaded baggage 1 into storage.

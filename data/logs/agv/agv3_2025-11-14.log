@@ -13,3 +13,7 @@
 [2025-11-14 02:01:58] AGV-3 moving to Gate D
 [2025-11-14 02:01:58] AGV-3 reached Gate D | Battery: 75.0%
 [2025-11-14 02:01:59] AGV-3 unloaded baggage 3 into storage.
+[2025-11-14 13:32:56] AGV-3 loaded baggage 5
+[2025-11-14 13:32:57] AGV-3 moving to Gate F
+[2025-11-14 13:32:57] AGV-3 reached Gate F | Battery: 75.0%
+[2025-11-14 13:32:59] AGV-3 unloaded baggage 5 into storage.

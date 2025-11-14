@@ -1,0 +1,8 @@
+[2025-11-14 13:13:26] Creating new task: TestTask for baggage 101
+[2025-11-14 13:13:26] AGV AGV-1 completed task: TestTask
+[2025-11-14 13:13:26] Creating new task: Move for baggage 102
+[2025-11-14 13:13:26] AGV AGV-1 completed task: Move
+[2025-11-14 13:13:26] AGV-Test joined charging queue.
+[2025-11-14 13:13:26] Charging START for AGV-Test
+[2025-11-14 13:13:26] JUnit Test Log
+[2025-11-14 13:13:35] JUnit Test Log
