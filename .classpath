@@ -6,7 +6,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="con" path="org.eclipse.jdt.junit.JUNIT_CONTAINER/5"/>
-	<classpathentry kind="src" path="src"/>
 	<classpathentry kind="src" path="AutomatedAirportLuggageSystem"/>
 	<classpathentry kind="lib" path="C:/Users/rajun/.p2/pool/plugins/junit-platform-suite-api_1.13.4.jar">
 		<attributes>
